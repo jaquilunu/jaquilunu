@@ -1,145 +1,142 @@
-<h1 align="center">Olá 👋, eu sou Jaqueline</h1>
+<div align="center">
 
-<table>
-<tr>
-<td width="60%" valign="middle">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:A78BFA&height=190&section=header&text=Jaqueline%20Concei%C3%A7%C3%A3o%20de%20Jesus&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Gest%C3%A3o%20de%20Projetos%20%26%20Inova%C3%A7%C3%A3o%20%7C%20PMO%20%C2%B7%20Dados%20%C2%B7%20Automa%C3%A7%C3%A3o%20%26%20Rob%C3%B3tica&descAlignY=60&descSize=14"/>
 
-<h3>Ciência da Computação | Desenvolvimento e Inovação | Automação | Robótica</h3>
+# Olá, eu sou a Jaqueline! ♡
+
+### Cientista da Computação | Gestão de Projetos & Inovação | PMO · Dados · Automação & Robótica
+
+Transformar ideias em realidade.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/jaquilunu">
+    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/jaquilunu">
+    <img src="https://img.shields.io/badge/GitHub-3B1D6A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="mailto:jaquilunu@gmail.com">
+    <img src="https://img.shields.io/badge/E--mail-DDD6FE?style=for-the-badge&logo=gmail&logoColor=3B1D6A" alt="E-mail"/>
+  </a>
+  <a href="https://lattes.cnpq.br/1258590365609519">
+    <img src="https://custom-icon-badges.demolab.com/badge/Curr%C3%ADculo_Lattes-8B5CF6?style=for-the-badge&logo=mortarboard&logoColor=white" alt="Currículo Lattes"/>
+  </a>
+</p>
+
+</div>
+
+---
+
+## ♡ Sobre mim
+
+Sou **Cientista da Computação**, formada pelo **Centro Universitário Jorge Amado (Unijorge)**, e desde maio de 2026 atuo em **Desenvolvimento e Inovação – Acelera na Fundação José Silveira**, aplicando minha experiência em **gestão de projetos e PMO** para construir soluções que melhoram processos de verdade — do controle de clima dos ambientes ao portal da área.
+
+Antes disso, passei pela gestão de projetos no **Hub Salvador**, pela gestão de projetos do **NITE na Unijorge** e pela **SINERGIA Condominial**, onde nasceu a ideia do meu trabalho de conclusão de curso.
+
+Minha trajetória conecta tecnologia, pesquisa e gestão: desenvolvo pesquisa aplicada em **visão computacional e robótica**, sou coautora do artigo sobre **detecção de fissuras em fachadas com drone** (avaliado com **nota 10**) e do artigo sobre **mão biônica**, além de ser cocriadora do **PinkCode**, projeto de inclusão de mulheres na tecnologia.
+
+Também conquistei o **3º lugar no NASA Space Apps Challenge 2023** em Salvador e participei do **Programa CI Digital**, residência em microeletrônica do **CEPEDI** e da **Softex**. **Acredito que a tecnologia serve para resolver problemas reais — e é isso que procuro em cada projeto.**
+
+---
+
+## ✿ Áreas de interesse
+
+<div align="center">
+
+| 📊 Gestão de Projetos | 📈 Dados | 🤖 Automação & IA | 💡 Inovação |
+|:---:|:---:|:---:|:---:|
+| Gestão de projetos | Power BI | ESP32 & IoT | Projetos de inovação |
+| PMO & KPIs | Excel & SQL | YOLOv8 & OpenCV | Robótica |
+| Scrum & Kanban | Dashboards | FastAPI | Ciência aberta |
+| Processos | Indicadores | Visão computacional | Transformação digital |
+
+</div>
+
+---
+
+## 💻 Tecnologias e ferramentas
+
+### Linguagens de programação
 
 <p>
-Sou estudante de <strong>Ciência da Computação</strong>, com foco em inovação, automação e gerenciamento de projetos.
+  <img src="https://img.shields.io/badge/Python-7C3AED?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Java-DDD6FE?style=for-the-badge&logo=openjdk&logoColor=3B1D6A" alt="Java"/>
+  <img src="https://img.shields.io/badge/C-7C3AED?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
+  <img src="https://img.shields.io/badge/JavaScript-DDD6FE?style=for-the-badge&logo=javascript&logoColor=3B1D6A" alt="JavaScript"/>
 </p>
+
+### Dados
 
 <p>
-Atualmente atuo em <strong>Desenvolvimento e Inovação na Fundação José Silveira</strong>, contribuindo para soluções tecnológicas, automação de processos, desenvolvimento de software e projetos de inovação.
+  <img src="https://custom-icon-badges.demolab.com/badge/Power_BI-7C3AED?style=for-the-badge&logo=graph&logoColor=white" alt="Power BI"/>
+  <img src="https://custom-icon-badges.demolab.com/badge/Excel-DDD6FE?style=for-the-badge&logo=table&logoColor=3B1D6A" alt="Excel"/>
+  <img src="https://img.shields.io/badge/SQL-7C3AED?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
 </p>
+
+### Gestão
 
 <p>
-Meu trabalho combina <strong>desenvolvimento de software, automação, metodologias ágeis, análise de dados e gerenciamento de projetos</strong>, buscando transformar ideias em soluções práticas.
+  <img src="https://custom-icon-badges.demolab.com/badge/MS_Project-DDD6FE?style=for-the-badge&logo=tasklist&logoColor=3B1D6A" alt="MS Project"/>
+  <img src="https://img.shields.io/badge/ClickUp-7C3AED?style=for-the-badge&logo=clickup&logoColor=white" alt="ClickUp"/>
+  <img src="https://img.shields.io/badge/Trello-DDD6FE?style=for-the-badge&logo=trello&logoColor=3B1D6A" alt="Trello"/>
+  <img src="https://img.shields.io/badge/Scrum-7C3AED?style=for-the-badge&logo=scrumalliance&logoColor=white" alt="Scrum"/>
 </p>
+
+### Automação & IA
 
 <p>
-Atualmente, minha principal metodologia de trabalho é o <strong>Scrum</strong>, utilizando práticas ágeis para organizar projetos, priorizar tarefas, colaborar com equipes e entregar melhorias continuamente.
+  <img src="https://img.shields.io/badge/ESP32-DDD6FE?style=for-the-badge&logo=espressif&logoColor=3B1D6A" alt="ESP32"/>
+  <img src="https://img.shields.io/badge/Arduino-7C3AED?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino"/>
+  <img src="https://img.shields.io/badge/YOLOv8-DDD6FE?style=for-the-badge&logo=ultralytics&logoColor=3B1D6A" alt="YOLOv8"/>
+  <img src="https://img.shields.io/badge/OpenCV-7C3AED?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
+  <img src="https://img.shields.io/badge/FastAPI-DDD6FE?style=for-the-badge&logo=fastapi&logoColor=3B1D6A" alt="FastAPI"/>
 </p>
 
-</td>
+---
 
-<td width="40%" align="center" valign="middle">
+## ✿ Projetos em destaque
 
-<img src="./halloween.gif" width="100%" alt="Jaqueline programando"/>
+### ♡ [Robô Atendente Cleiton](https://github.com/jaquilunu/Cleiton-the-Service-Robot)
 
-<br><br>
+Robô físico com inteligência artificial para autoatendimento acadêmico, com visão computacional, comandos de voz e interface gráfica, reconhecido pela Unijorge como o projeto mais inovador de 2024.
 
-<strong>Transformo ideias em realidade</strong>
+### ♡ Detecção de fissuras em fachadas com drone
 
-</td>
-</tr>
-</table>
+Sistema embarcado acessível com ESP32-CAM e YOLOv8 para triagem de fissuras em fachadas prediais, trabalho de conclusão de curso avaliado com nota 10.
 
-<p align="center">
-  <img src="./fineline.gif" width="100%" alt="divider"/>
-</p>
+### ♡ Mão Biônica
 
+Artigo sobre prótese de mão acessível com robótica e controle de movimento, fruto de iniciação científica na Unijorge.
 
-## 🛠️ Tecnologias
+### ♡ [Salus T](https://github.com/jaquilunu/SalusT)
 
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="34" title="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="34" title="Java"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="34" title="C"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="34" title="C++"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="34" title="JavaScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="34" title="Node.js"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="34" title="SQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" width="34" title="Arduino"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="34" title="Git"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="34" title="Figma"/>
-</p>
+Plataforma digital de apoio, visibilidade e empoderamento da população trans e travesti, inspirada em fóruns colaborativos.
 
-<p align="center">
-  Python · Java · C · C++ · JavaScript · Node.js · SQL · Arduino · Git · Figma
-</p>
+### ♡ PinkCode
 
-<p align="center">
-  <img src="./fineline.gif" width="100%" alt="divider"/>
-</p>
+Projeto de inclusão de mulheres na tecnologia, do qual sou cocriadora e instrutora, com aulas de lógica em C e Python.
 
-## 💻 Desenvolvimento e Inovação
+> Em breve, mais projetos, experimentos e soluções desenvolvidas ao longo da minha jornada estarão disponíveis aqui!
 
-Meu trabalho é voltado para a construção e melhoria de soluções tecnológicas por meio de:
-
-- Automação de processos
-- Desenvolvimento de software
-- Robótica e Inteligência Artificial
-- IoT e sistemas embarcados
-- Análise de dados
-- UX/UI
-- Gerenciamento de projetos
-- Scrum e metodologias ágeis
-
-<p align="center">
-  <img src="./fogomexendo.gif" width="110" alt="Automation"/>
-</p>
-
-<p align="center">
-  <img src="./fineline.gif" width="100%" alt="divider"/>
-</p>
+---
 
 ## 📊 GitHub
 
 <p align="center">
-  <img src="./profile/stats.svg" width="48%" alt="GitHub Stats"/>
-  <img src="./profile/top-langs.svg" width="48%" alt="Top Languages"/>
+  <img src="./profile/stats.svg#gh-dark-mode-only" height="175" alt="Estatísticas no modo escuro"/>
+  <img src="./profile/stats-light.svg#gh-light-mode-only" height="175" alt="Estatísticas no modo claro"/>
+  <img src="./profile/top-langs.svg#gh-dark-mode-only" height="175" alt="Linguagens no modo escuro"/>
+  <img src="./profile/top-langs-light.svg#gh-light-mode-only" height="175" alt="Linguagens no modo claro"/>
 </p>
 
-<p align="center">
-  <img src="./fineline.gif" width="100%" alt="divider"/>
-</p>
+---
 
-## 🎯 Projetos & Interesses
+<div align="center">
 
-Tenho interesse em projetos que conectem:
+### ♡ Obrigada por visitar meu perfil!
 
-<p align="center">
-  <strong>Software + Automação + Hardware + Inteligência Artificial + Inovação</strong>
-</p>
+*Transformar ideias em realidade.*
 
-Busco desenvolver soluções tecnológicas que sejam eficientes, escaláveis e capazes de impactar o mundo.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:A78BFA,100:7C3AED&height=110&section=footer"/>
 
-<p align="center">
-  <img src="./gatinhocorrendo.gif" width="120" alt="Moving forward"/>
-</p>
-
-<p align="center">
-  <img src="./fineline.gif" width="100%" alt="divider"/>
-</p>
-
-## 🌐 Conecte-se comigo
-
-<p align="center">
-
-<a href="mailto:jaquilunu@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-6f2dbd?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-</a>
-
-<a href="https://instagram.com/Jaquilunu">
-<img src="https://img.shields.io/badge/Instagram-7b2cbf?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
-
-<a href="https://www.linkedin.com/in/jaquilunu">
-<img src="https://img.shields.io/badge/LinkedIn-5a189a?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-
-<a href="https://discordapp.com/users/jaquilunu">
-<img src="https://img.shields.io/badge/Discord-9d4edd?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
-</a>
-
-</p>
-
-<p align="center">
-  <img src="./fineline.gif" width="100%" alt="divider"/>
-</p>
-
-<p align="center">
-  <i>Transformo ideias em realidade</i>
-</p>
+</div>
