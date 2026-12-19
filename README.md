@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:A78BFA&height=190&section=header&text=Jaqueline%20Concei%C3%A7%C3%A3o%20de%20Jesus&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Gest%C3%A3o%20de%20Projetos%20%26%20Inova%C3%A7%C3%A3o%20%7C%20PMO%20%C2%B7%20Dados%20%C2%B7%20Automa%C3%A7%C3%A3o%20%26%20Rob%C3%B3tica&descAlignY=60&descSize=14"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:A78BFA&height=190&section=header&text=Jaqueline%20Concei%C3%A7%C3%A3o%20de%20Jesus&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Gest%C3%A3o%20de%20Projetos%20%26amp%3B%20Inova%C3%A7%C3%A3o%20%7C%20PMO%20%C2%B7%20Dados%20%C2%B7%20Automa%C3%A7%C3%A3o%20%26amp%3B%20Rob%C3%B3tica&descAlignY=60&descSize=14"/>
 
 # Olá, eu sou a Jaqueline! ♡
 
@@ -123,10 +123,10 @@ Projeto de inclusão de mulheres na tecnologia, do qual sou cocriadora e instrut
 ## 📊 GitHub
 
 <p align="center">
-  <img src="./profile/stats.svg#gh-dark-mode-only" height="175" alt="Estatísticas no modo escuro"/>
-  <img src="./profile/stats-light.svg#gh-light-mode-only" height="175" alt="Estatísticas no modo claro"/>
-  <img src="./profile/top-langs.svg#gh-dark-mode-only" height="175" alt="Linguagens no modo escuro"/>
-  <img src="./profile/top-langs-light.svg#gh-light-mode-only" height="175" alt="Linguagens no modo claro"/>
+  <img src="./profile/stats.svg#gh-dark-mode-only" height="165" alt="Estatísticas no modo escuro"/>
+  <img src="./profile/stats-light.svg#gh-light-mode-only" height="165" alt="Estatísticas no modo claro"/>
+  <img src="./profile/top-langs.svg#gh-dark-mode-only" height="165" alt="Linguagens no modo escuro"/>
+  <img src="./profile/top-langs-light.svg#gh-light-mode-only" height="165" alt="Linguagens no modo claro"/>
 </p>
 
 ---
